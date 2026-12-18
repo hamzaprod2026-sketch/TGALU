@@ -125,6 +125,7 @@ function RootShell({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
       <head>
+        <script src="https://app.agency-five.com/preview-guard.js"></script>
         <HeadContent />
       </head>
       <body>
